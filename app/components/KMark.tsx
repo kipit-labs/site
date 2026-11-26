@@ -37,7 +37,6 @@ export function KMark() {
           );
         })}
       </div>
-      <p className="k-count">{bySlot.size} of 10 dots taken</p>
 
       {hover !== null && (
         // The same text is in the project cards below, so screen readers skip this copy.

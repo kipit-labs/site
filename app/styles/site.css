@@ -35,8 +35,8 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-rad
 .hero h1 { margin: 0; font: 750 clamp(56px, 8vw, 112px)/0.95 var(--display); letter-spacing: -0.04em; }
 .lede { margin: 0; max-width: 34ch; font-size: 20px; color: var(--ink-soft); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px; }
-.chips a { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 4px 16px 4px 4px; border: 1px solid var(--rule); border-radius: 12px; text-decoration: none; font-weight: 500; font-size: 15px; }
-.chips a:hover { border-color: var(--rule-strong); }
+.chips a { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 4px 16px 4px 4px; border: 1px solid var(--dot); border-radius: 12px; text-decoration: none; font-weight: 500; font-size: 15px; transition: background 0.15s; }
+.chips a:hover { background: var(--panel); }
 .project-logo { flex: none; display: block; }
 
 /* The big K: 4 columns × 5 rows of 64px cells. */
@@ -46,7 +46,6 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-rad
 .k-dot:hover, .k-dot:focus-visible { transform: scale(1.14); }
 .k-dot:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 50%; }
 .k-dot.free { background: transparent; border: 3px solid var(--dot); }
-.k-count { margin: 16px 0 0; font: 13px var(--mono); color: var(--ink-mute); }
 .k-pop { position: absolute; right: calc(100% + 24px); top: var(--y); width: 300px; z-index: 2; display: flex; flex-direction: column; gap: 12px; padding: 18px; background: var(--pop); border: 1px solid var(--rule-strong); border-radius: 14px; box-shadow: 0 12px 32px rgb(0 0 0 / 0.4); }
 .k-pop-head { display: flex; align-items: center; gap: 14px; }
 .k-pop strong { font: 700 22px var(--display); letter-spacing: -0.02em; }

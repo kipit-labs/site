@@ -64,7 +64,7 @@ export default function Home() {
             <p className="lede">Self-made tools I use every day, shared in case you need them too.</p>
             <nav className="chips" aria-label="Projects">
               {PROJECTS.map((p) => (
-                <a key={p.id} href={`#${p.id}`}>
+                <a key={p.id} href={`#${p.id}`} style={{ "--dot": colorOf(p.slot) } as CSSProperties}>
                   <ProjectLogo id={p.id} color={colorOf(p.slot)} size={40} />
                   {p.name}
                 </a>
