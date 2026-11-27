@@ -39,6 +39,19 @@ const LOGOS: Record<string, React.ReactNode> = {
       <path d="M5.5 20 9.5 13.5 13.5 20Z" fill="#ff6b4a" stroke="#ff6b4a" strokeWidth="1" strokeLinejoin="round" />
     </>
   ),
+  // The app icon from kipitfit's web/public/icon.svg: a barbell.
+  kipitfit: (
+    <>
+      <rect x="1" y="1" width="24" height="24" rx="5" fill="#2a1a2e" />
+      <g fill="#3dd6b0">
+        <rect x="4.2" y="15.9" width="1.4" height="3.2" rx="0.5" />
+        <rect x="5.6" y="14" width="2.2" height="7" rx="0.7" />
+        <rect x="7.8" y="16.85" width="4.4" height="1.3" />
+        <rect x="12.2" y="14" width="2.2" height="7" rx="0.7" />
+        <rect x="14.4" y="15.9" width="1.4" height="3.2" rx="0.5" />
+      </g>
+    </>
+  ),
   kipitidy: (
     <>
       <rect x="1" y="1" width="24" height="24" rx="5" fill="#1a1530" />
