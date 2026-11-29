@@ -61,6 +61,20 @@ const LOGOS: Record<string, React.ReactNode> = {
       <rect x="12.5" y="15" width="5" height="5" rx="1" fill="#8b5cf6" />
     </>
   ),
+  // kipitid's logo.svg: an account in front, a friend behind.
+  kipitid: (
+    <>
+      <rect x="1" y="1" width="24" height="24" rx="5" fill="#2e1526" />
+      <g fill="#ff4fa3" opacity=".4">
+        <circle cx="12.35" cy="12.8" r="1.61" />
+        <path d="M9.69 18.12a2.66 2.66 0 0 1 5.32 0Z" />
+      </g>
+      <g fill="#ff4fa3">
+        <circle cx="8.15" cy="14.62" r="1.89" />
+        <path d="M5 20.5a3.15 3.15 0 0 1 6.3 0Z" />
+      </g>
+    </>
+  ),
 };
 
 /** The K at card size, with one project's dot lit. */
