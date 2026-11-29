@@ -66,6 +66,15 @@ export const PROJECTS: Project[] = [
     description: "kipit-labs UI kit: compact shadcn-based React components and their Tailwind v4 theme.",
     links: [{ label: "npm", href: "https://www.npmjs.com/package/@kipit-labs/kipitidy" }, repo("kipitidy")],
   },
+  {
+    id: "kipitid",
+    name: "kipitid",
+    slot: 0,
+    description:
+      "One account for every kipit-labs app deployed together: OpenID Connect provider plus shared profiles and friends. Go + SQLite.",
+    status: "In the works",
+    links: [repo("kipitid")],
+  },
 ];
 
 // A project added with a taken or missing slot fails the build instead of hiding another one.
