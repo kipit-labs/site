@@ -69,6 +69,24 @@ const LOGOS: Record<string, React.ReactNode> = {
       </g>
     </>
   ),
+  // The app icon from kipitshare's web/public/icon.svg: a download arrow into a tray.
+  kipitshare: (
+    <>
+      <rect x="1" y="1" width="24" height="24" rx="5" fill="#0c2533" />
+      <g
+        transform="translate(4.6 12.9) scale(.55) translate(-5 -6.5)"
+        fill="none"
+        stroke="#38bdf8"
+        strokeWidth="2.4"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M13 4v10" />
+        <path d="m8.5 9.5 4.5 4.5 4.5-4.5" />
+        <path d="M5 16v2.5A1.5 1.5 0 0 0 6.5 20h13a1.5 1.5 0 0 0 1.5-1.5V16" />
+      </g>
+    </>
+  ),
   kipitidy: (
     <>
       <rect x="1" y="1" width="24" height="24" rx="5" fill="#1a1530" />
