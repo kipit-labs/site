@@ -52,6 +52,23 @@ const LOGOS: Record<string, React.ReactNode> = {
       </g>
     </>
   ),
+  // The app icon from kipitchat's web/public/icon.svg: a speech bubble.
+  kipitchat: (
+    <>
+      <rect x="1" y="1" width="24" height="24" rx="5" fill="#2e2114" />
+      <g transform="translate(4.6 12.9) scale(.55) translate(-5 -6.5)">
+        <path
+          d="M8 6.5h10a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3h-6.5l-4 3.5v-3.6A3 3 0 0 1 5 14.5v-5a3 3 0 0 1 3-3Z"
+          fill="#ff9f1c"
+        />
+        <g fill="#2e2114">
+          <circle cx="9.5" cy="12" r="1.25" />
+          <circle cx="13" cy="12" r="1.25" />
+          <circle cx="16.5" cy="12" r="1.25" />
+        </g>
+      </g>
+    </>
+  ),
   kipitidy: (
     <>
       <rect x="1" y="1" width="24" height="24" rx="5" fill="#1a1530" />
